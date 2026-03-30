@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Driver Dashboard</title>
+  <link rel="stylesheet" href="../static/dashboard.css">
+</head>
+<body>
+
+<div class="header">
+  <div class="profile"></div>
+  <div>
+    <div>Name: {{ name }}</div>
+    <div>Bus: {{ bus_number }}</div>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <h3>Trip Control</h3>
+    <div class="button-row">
+      <button class="btn">Start Trip</button>
+      <button class="btn secondary">Send Live Location</button>
+      <a href="/logout"><button class="btn">Log-out</button></a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Student Notifications</h3>
+    <div class="notice">
+      Student: Please wait at stop 3
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
